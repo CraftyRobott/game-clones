@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="menu">
+    <h1>Game Lobby</h1>
+
+    <button onclick="join('pool')">
+        8-Ball Pool
+    </button>
+
+    <div id="queue"></div>
+</div>
+
+<div id="waiting" style="display:none;">
+    <h2>Waiting for players...</h2>
+    <div id="queueInfo"></div>
+</div>
+
+<canvas id="game"></canvas>
+
+<script src="https://unpkg.com/colyseus.js@0.15.25/dist/colyseus.js"></script>
+<script src="game.js"></script>
+
+</body>
+</html>
