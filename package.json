@@ -14,6 +14,16 @@
     "@colyseus/schema": "^4.0.25",
     "@colyseus/ws-transport": "^0.17.13",
     "colyseus": "^0.17.10",
-    "express": "^5.2.1"
-  }
+    "express": "^5.2.1",
+    "matter-js": "^0.20.0",
+    "socket.io": "^4.8.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CraftyRobott/game-clones.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CraftyRobott/game-clones/issues"
+  },
+  "homepage": "https://github.com/CraftyRobott/game-clones#readme"
 }

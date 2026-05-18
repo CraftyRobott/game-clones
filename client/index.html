@@ -1,29 +1,38 @@
 <!DOCTYPE html>
 <html>
 <head>
-<link rel="stylesheet" href="style.css">
+    <title>CRAFTY-GAMES</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<div id="menu">
-    <h1>Game Lobby</h1>
-
-    <button onclick="join('pool')">
-        8-Ball Pool
-    </button>
-
-    <div id="queue"></div>
+<div id="splash">
+    <h1>CRAFTY-GAMES</h1>
+    <button id="startBtn">START</button>
 </div>
 
-<div id="waiting" style="display:none;">
-    <h2>Waiting for players...</h2>
-    <div id="queueInfo"></div>
+<div id="menu" style="display:none;">
+    <div class="game" data-game="pool">
+        8-Ball Pool <span id="poolCount">0</span>
+    </div>
+
+    <div class="game" data-game="archery">
+        Archery <span id="archeryCount">0</span>
+    </div>
 </div>
 
-<canvas id="game"></canvas>
+<div id="queue" style="display:none;">
+    <h2>Waiting for opponent...</h2>
+    <button id="cancelBtn">Cancel</button>
+</div>
 
-<script src="https://unpkg.com/colyseus.js@0.15.25/dist/colyseus.js"></script>
-<script src="game.js"></script>
+<div id="game" style="display:none;">
+    <h2>Game Started</h2>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="js/socket.js"></script>
+<script src="js/app.js"></script>
 
 </body>
 </html>

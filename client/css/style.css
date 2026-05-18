@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0b1410;
+    color: white;
+    text-align: center;
+}
+
+#splash, #menu, #queue, #game {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.game {
+    margin: 10px;
+    padding: 20px;
+    background: #1c2f26;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+    .game {
+        font-size: 1.2rem;
+    }
+}
